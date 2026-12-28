@@ -7,7 +7,7 @@ cask "ytk" do
   desc "Native macOS app for archiving YouTube videos, Shorts, playlists, and MP3"
   homepage "https://github.com/shin13/yt-archive-kit"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
   depends_on arch: :arm64
 
   app "YTK.app"

@@ -9,7 +9,7 @@ Personal Homebrew tap for macOS apps and CLI tools.
 Self-contained native macOS 14+ (Apple Silicon) app for archiving YouTube videos, Shorts, playlists, and MP3 audio.
 
 ```bash
-# Install
+# Install (Homebrew may prompt `brew trust shin13/tap` on first use)
 brew install --cask shin13/tap/ytk
 
 # First launch (ad-hoc signed release)
