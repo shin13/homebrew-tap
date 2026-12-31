@@ -1,6 +1,6 @@
 cask "ytk" do
-  version "1.2.0"
-  sha256 "5ec09011ff75cbf762d7bce842d12dd88f698768a70ce26e2f924aef01f7ecfa"
+  version "1.3.0"
+  sha256 "327408849b20953d8e40d7b8d8d10120e4db853803aea0562e9e5947678192fa"
 
   url "https://github.com/shin13/yt-archive-kit/releases/download/v#{version}/YTK-v#{version}-macos-arm64.zip"
   name "YTK"
